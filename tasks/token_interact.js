@@ -1,5 +1,5 @@
 const { task } = require("hardhat/config")
-task("token0_interact","----*******interact*******----")
+task("token_interact","----*******interact*******----")
 .addParam("addr0","contract address")
 .addParam("addr1","another contract address")
 .setAction(async (taskArgs, hre) => {
